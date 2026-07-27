@@ -2,7 +2,7 @@
 
 > Read the fine print, so you don't have to.
 
-A CLI tool that fetches any privacy policy or terms of service from a URL, analyzes it for red flags, hidden meanings, unfair clauses, and missing protections — then gives you a risk score so you know exactly what you're agreeing to.
+A CLI tool that fetches any privacy policy or terms of service from a URL, analyzes it for red flags, hidden meanings, unfair clauses, and missing protections, then gives you a risk score so you know exactly what you're agreeing to.
 
 ## Features
 
@@ -27,7 +27,7 @@ A CLI tool that fetches any privacy policy or terms of service from a URL, analy
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/privacy-policy-analyzer.git
+git clone https://github.com/Disco-ronin/privacy-policy-analyzer.git
 cd privacy-policy-analyzer
 pip install -r requirements.txt
 ```
